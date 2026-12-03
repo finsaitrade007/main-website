@@ -1,5 +1,7 @@
 import Link from "@/components/SmartLink";
 import { getHomepage, type StrapiHomepage } from "@/lib/strapi";
+import HeroSlider from "@/components/HeroSlider";
+import { heroPromoState } from "@/lib/promotions";
 
 /**
  * The secondary CTA renders a real arrow icon. Existing CMS copy still ends in
@@ -76,7 +78,11 @@ export default async function HeroSection() {
       cms?.heroCtaSecondaryHref || FALLBACK.heroCtaSecondaryHref,
   };
 
+  // Scheduled promo banners slide in front of the regular hero while live.
+  const { promos, initialLiveIds } = heroPromoState();
+
   return (
+    <HeroSlider promos={promos} initialLiveIds={initialLiveIds}>
     <section className="hero">
       <video
         autoPlay
@@ -147,5 +153,6 @@ export default async function HeroSection() {
         </div>
       </div>
     </section>
+    </HeroSlider>
   );
 }

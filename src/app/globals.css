@@ -3678,3 +3678,216 @@ body {
   .reg-hero { padding: 112px 14px 40px !important; }
   .reg-cta-band { padding: 24px 14px !important; }
 }
+
+/* ── Hero slider: scheduled promo banners in front of the regular hero ── */
+.hero-slider {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  background: #050208;
+  overflow: hidden;
+}
+.hero-slider__viewport {
+  overflow: hidden;
+  touch-action: pan-y;
+}
+.hero-slider__track {
+  display: flex;
+  transition: transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+}
+.hero-slider__slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  display: flex;
+}
+.hero-slider__slide > * {
+  flex: 1 1 auto;
+}
+/* The regular hero is full-bleed on its own; inside the slider the slider is. */
+.hero-slider .hero {
+  width: 100%;
+  margin-left: 0;
+}
+
+.hero-promo {
+  position: relative;
+  display: block;
+  height: 777px;
+  overflow: hidden;
+  background: #040d22;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.hero-promo__fill {
+  object-fit: cover;
+  filter: blur(36px) brightness(0.55);
+  transform: scale(1.15);
+}
+.hero-promo__frame {
+  position: absolute;
+  inset: 0;
+}
+.hero-promo__img {
+  object-fit: contain;
+  transition: transform 0.6s ease;
+}
+.hero-promo:hover .hero-promo__img {
+  transform: scale(1.01);
+}
+.hero-promo:focus-visible {
+  outline: 2px solid #7DB9D6;
+  outline-offset: -4px;
+}
+.hero-promo__mobile {
+  display: none;
+}
+
+.hero-slider__arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border-radius: 50%;
+  border: 1px solid rgba(125, 185, 214, 0.35);
+  background: rgba(5, 24, 40, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease, background 0.2s ease;
+}
+.hero-slider__arrow--prev { left: 20px; }
+.hero-slider__arrow--next { right: 20px; }
+.hero-slider:hover .hero-slider__arrow,
+.hero-slider__arrow:focus-visible {
+  opacity: 1;
+}
+.hero-slider__arrow:hover {
+  background: rgba(5, 111, 180, 0.75);
+}
+
+.hero-slider__controls {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: rgba(5, 2, 8, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.hero-slider__dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+.hero-slider__dot[aria-current="true"] {
+  width: 26px;
+  background: linear-gradient(90deg, #056FB4 0%, #7DB9D6 100%);
+}
+.hero-slider__pause {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+}
+.hero-slider__pause:hover { color: #fff; }
+.hero-slider__dot:focus-visible,
+.hero-slider__pause:focus-visible {
+  outline: 2px solid #7DB9D6;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  .hero-promo {
+    height: 100%;
+    min-height: 680px;
+  }
+  .hero-slider__arrow { display: none; }
+}
+
+/* Phones: the whole banner sits under the navbar, with a real button below. */
+@media (max-width: 768px) {
+  .hero-promo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    min-height: 560px;
+    padding: 96px 16px 64px;
+    box-sizing: border-box;
+  }
+  .hero-promo__fill {
+    filter: blur(40px) brightness(0.45);
+  }
+  .hero-promo__frame {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  }
+  .hero-promo:hover .hero-promo__img { transform: none; }
+  .hero-promo__mobile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .hero-promo__cta {
+    display: inline-flex;
+    align-items: center;
+    height: 48px;
+    padding: 0 28px;
+    border-radius: 26px;
+    border: 1px solid rgba(125, 185, 214, 0.55);
+    background: linear-gradient(90deg, #056FB4 0%, #7DB9D6 100%);
+    box-shadow: 0 6px 20px rgba(5, 111, 180, 0.38);
+    color: #fff;
+    font-family: var(--font-sora), 'Sora', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  .hero-promo__terms {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+  }
+  .hero-slider__controls { bottom: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slider__track,
+  .hero-promo__img,
+  .hero-slider__dot {
+    transition: none;
+  }
+}
