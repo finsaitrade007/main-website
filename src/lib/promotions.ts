@@ -26,19 +26,20 @@ export type HeroPromo = {
 };
 
 export const HERO_PROMOS: HeroPromo[] = [
-  {
-    id: "new-year-trading-boost-2026",
-    image: "/promotions/new-year-trading-boost-25-bonus.jpg",
-    width: 1774,
-    height: 887,
-    alt: "New Year Trading Boost, 3 Dec 2026 to 1 Jan 2027: 25% bonus on your first deposit, up to $5,000, on the Smart Choice account. T&C apply.",
-    href: "https://fx.finsaitrade.com/auth/register",
-    ctaLabel: "Claim 25% Bonus",
-    terms: "Smart Choice account only. *T&C apply.",
-    startsAt: "2026-12-03T00:00:00+05:30",
-    // Last moment shown: 1 Jan 2027, 11:59:59 PM IST.
-    endsAt: "2027-01-02T00:00:00+05:30",
-  },
+  // Removed from the site on request (3 Dec 2026). Uncomment to bring it back.
+  // {
+  //   id: "new-year-trading-boost-2026",
+  //   image: "/promotions/new-year-trading-boost-25-bonus.jpg",
+  //   width: 1774,
+  //   height: 887,
+  //   alt: "New Year Trading Boost, 3 Dec 2026 to 1 Jan 2027: 25% bonus on your first deposit, up to $5,000, on the Smart Choice account. T&C apply.",
+  //   href: "https://fx.finsaitrade.com/auth/register",
+  //   ctaLabel: "Claim 25% Bonus",
+  //   terms: "Smart Choice account only. *T&C apply.",
+  //   startsAt: "2026-12-03T00:00:00+05:30",
+  //   // Last moment shown: 1 Jan 2027, 11:59:59 PM IST.
+  //   endsAt: "2027-01-02T00:00:00+05:30",
+  // },
 ];
 
 export function isPromoLive(p: HeroPromo, now: number = Date.now()): boolean {
