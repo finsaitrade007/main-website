@@ -4,6 +4,7 @@ import {
   isMailerConfigured,
   sendContactMail,
 } from "@/lib/mailer";
+import { crmConfigured, sendLeadToCrm } from "@/lib/crm";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -187,7 +188,28 @@ export async function POST(req: NextRequest) {
     };
   }
 
+  // Contact enquiries also go to the CRM (in parallel with the email). Careers
+  // applications are not sales leads and stay email-only.
+  const crmPromise =
+    formType === "contact" && crmConfigured()
+      ? sendLeadToCrm({
+          fullName,
+          email,
+          dialCode,
+          mobile,
+          queryType: rows["Query Type"],
+          message: rows.Message,
+          page: req.headers.get("referer") ?? undefined,
+        }).then((r) => {
+          if (r.ok) console.info("[/api/contact] CRM lead:", r.status, r.leadId ?? "");
+          else console.error("[/api/contact] CRM lead failed:", r.error);
+          return r.ok;
+        })
+      : Promise.resolve(false);
+
   if (!isMailerConfigured()) {
+    // The CRM still has the lead: the enquiry is not lost.
+    if (await crmPromise) return NextResponse.json({ ok: true });
     console.error(
       "[/api/contact] mailer not configured — set RESEND_API_KEY or SMTP_HOST/SMTP_USER/SMTP_PASS in production env",
     );
@@ -212,10 +234,13 @@ export async function POST(req: NextRequest) {
       attachment,
     });
 
+    await crmPromise;
     return NextResponse.json({ ok: true });
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     console.error("[/api/contact] send failed:", message, err);
+    // The CRM still has the lead: the enquiry is not lost.
+    if (await crmPromise) return NextResponse.json({ ok: true });
     return NextResponse.json(
       {
         ok: false,
