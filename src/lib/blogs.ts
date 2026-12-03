@@ -59,6 +59,548 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "best-commodity-to-trade-in-india",
+    category: "Trading Education",
+    title: "Best Commodity to Trade in India: 5 Most-Traded Commodities",
+    excerpt: "Gold, silver, natural gas, copper and crude oil were India's most-traded commodities in FY26. Compare their price moves, volatility, contracts and risks before you trade.",
+    image: "/blogs/best-commodity-to-trade-in-india/banner-best-commodity-to-trade-in-india-16x9.jpg",
+    readTime: "11 min read",
+    publishedAt: "2026-12-03",
+    author: "Finsai Trade Research",
+    cta: {
+      heading: "Trade commodity CFDs on MT5",
+      text: "Trade CFDs on metals and energies, including gold, silver and crude oil, on MetaTrader 5. CFDs are leveraged and can result in rapid losses, so practise on a demo account first.",
+      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      secondary: { label: "Explore Commodities", href: "/commodities" },
+    },
+    metaTitle: "Best Commodity to Trade in India: 5 Most-Traded Commodities (FY26)",
+    metaDescription: "Gold, silver, natural gas, copper and crude oil led India's commodity trading in FY26. Compare price moves, volatility, contract sizes and key risks before you trade.",
+    sections: [
+      {
+        blocks: [
+          {
+            type: "paragraph",
+            text: "There is no single best commodity to trade in India for every trader. The right choice depends on your trading strategy, risk tolerance, available capital and the contract you intend to trade."
+          },
+          {
+            type: "paragraph",
+            text: "According to the Securities and Exchange Board of India (SEBI), gold, silver, natural gas, copper and crude oil were among the most actively traded commodities in India by turnover during FY 2025–26."
+          },
+          {
+            type: "paragraph",
+            text: "These commodities represent three major market segments: bullion, energy and base metals. Each responds to different economic and market conditions. Gold prices are influenced by interest rates and safe-haven demand, while crude oil responds to global supply and demand. Copper, meanwhile, is closely linked to industrial activity."
+          },
+          {
+            type: "paragraph",
+            text: "High trading activity does not automatically mean lower risk or better trading opportunities. Traders should compare liquidity, bid–ask spreads, volatility, lot size, margin requirements and expiry dates before selecting a contract."
+          },
+          {
+            type: "paragraph",
+            text: "This guide examines the five commodities, their FY26 price movements, available contract variants and the factors traders should consider before entering the market."
+          },
+        ]
+      },
+      {
+        heading: "Which Are the Most Traded Commodities in India?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The five most actively traded commodities in India by turnover during FY26 were:"
+          },
+          { type: "bullets", items: ["Gold", "Silver", "Natural gas", "Copper", "Crude oil"] },
+          {
+            type: "paragraph",
+            text: "SEBI identifies these commodities in its [FY 2025–26 Annual Report](https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2004.pdf) but does not provide a strict ranking among them."
+          },
+        ]
+      },
+      {
+        heading: "What Are the Most Traded Commodities in India by Segment?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The five commodities belong to three broad segments:"
+          },
+          {
+            type: "image",
+            src: "/blogs/best-commodity-to-trade-in-india/most-traded-commodities-india-segments.jpg",
+            alt: "Infographic showing five most-traded commodities in India: gold and silver in bullion, natural gas and crude oil in energy, and copper in base metals, along with their main price drivers.",
+            caption: "Gold, silver, natural gas, copper, and crude oil dominate India's commodity derivatives activity. However, each responds to different market forces."
+          },
+        ]
+      },
+      {
+        heading: "What Is the Difference Between Turnover, Volume and Open Interest?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Turnover, traded volume and open interest are three measures of commodity market activity. They provide different information about trading participation."
+          },
+          {
+            type: "bullets",
+            items: [
+              "**Turnover:** The total monetary value of contracts traded during a specific period.",
+              "**Traded volume:** The total number of contracts or quantity traded during a specific period.",
+              "**Open interest:** The total number of outstanding contracts that have not yet been closed or settled.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "For example, a commodity contract may record high trading volume because traders frequently open and close positions. However, its open interest may remain relatively low if most positions are closed during the same session."
+          },
+          {
+            type: "paragraph",
+            text: "SEBI also reports two types of options turnover:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "**Notional turnover:** The underlying value represented by options contracts.",
+              "**Premium turnover:** The actual premium paid for the options.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Turnover helps identify the scale of trading activity, but it does not independently establish the liquidity of an individual contract. Traders should also examine traded volume, open interest, bid–ask spreads and market depth."
+          },
+        ]
+      },
+      {
+        heading: "What Are the Five Best Commodities to Trade in India?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Gold, silver, natural gas, copper and crude oil are among the most actively traded commodities in India. They offer exposure to different market segments, from bullion and energy to industrial metals."
+          },
+          {
+            type: "paragraph",
+            text: "However, each commodity behaves differently. Some respond to interest rates and currency movements, while others depend on weather, industrial demand, and global supply."
+          },
+          {
+            type: "paragraph",
+            text: "Here is what traders should know about these five commodities, their price movements, and the factors that influence them."
+          },
+          { type: "subheading", text: "1. Gold" },
+          {
+            type: "paragraph",
+            text: "Gold futures on India's Multi Commodity Exchange (MCX) [rose strongly in FY26](https://www.mcxindia.com/docs/default-source/media/press-release/english/2026/may/press-release_mcx-q4-fy26_08may2026.pdf) (roughly in the 60–70% range based on available market data). Price moves often track safe-haven demand during geopolitical tension and shifts in US trade policy. Other major drivers include US interest rates, US dollar strength, central-bank buying, and seasonal Indian demand during wedding and festival periods. Because gold is priced in dollars globally, a weaker rupee can lift the domestic (rupee) price even when the international dollar price is relatively stable."
+          },
+          { type: "subheading", text: "2. Silver" },
+          {
+            type: "paragraph",
+            text: "Silver was one of the strongest performers. MCX silver futures rose approximately [135% in FY26](https://www.motilaloswal.com/news/commodities/13087), reaching lifetime highs amid a structural supply deficit. Silver has a dual character, part precious metal and part industrial metal, with significant demand from electronics, solar, and related technologies. That dual demand, combined with a smaller market than gold, contributes to larger price swings in both directions."
+          },
+          { type: "subheading", text: "3. Natural Gas" },
+          {
+            type: "paragraph",
+            text: "Natural gas was the only major contract among the five to [decline in FY26](https://www.mcxindia.com/docs/default-source/products/energy/performance-review/performance-review-report-for-natural-gas-2025-2026.pdf), with MCX futures falling. Drivers included record US supply, relatively mild weather, and elevated storage levels. Prices respond primarily to weather, storage reports, production, and LNG flows. The MCX contract tracks global (mainly US) benchmarks, so US data frequently influence Indian prices."
+          },
+          { type: "subheading", text: "4. Copper" },
+          {
+            type: "paragraph",
+            text: "MCX copper futures [rose in FY26](https://economictimes.indiatimes.com/markets/commodities/news/coppers-bull-run-not-over-yet-after-60-surge-in-2025-all-eyes-on-2026-outlook-as-analysts-predict-further-upside/articleshow/126301040.cms). Key supporting factors included demand linked to green energy and AI-related infrastructure, mining disruptions in South America, and production constraints in China that contributed to supply tightness. Copper is sensitive to industrial demand, infrastructure spending, China's factory activity, mine supply, and the energy transition. Unlike gold, copper prices often weaken when global growth concerns rise."
+          },
+          { type: "subheading", text: "5. Crude Oil" },
+          {
+            type: "paragraph",
+            text: "MCX crude oil futures [rose substantially in FY26](https://www.fortuneindia.com/business-news/crude-oil-rises-on-mcx-as-west-asia-tensions-escalate-brent-tops-105/131306), though prices spent much of the year relatively range-bound before jumping sharply in March 2026 amid the US–Iran / West Asia conflict and related supply concerns, such as risks to the Strait of Hormuz. Crude responds to OPEC+ decisions, inventory data, geopolitical disruptions, global demand, and currency movements."
+          },
+        ]
+      },
+      {
+        heading: "How Does the USD/INR Exchange Rate Affect Commodity Trading in India?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Most internationally traded commodities (gold, silver, crude oil, natural gas, base metals, etc.) are priced in US dollars on global benchmarks. Indian exchange contracts on the MCX are quoted in Indian rupees."
+          },
+          {
+            type: "paragraph",
+            text: "As a result, the USD/INR exchange rate is a key determinant of domestic commodity prices."
+          },
+          {
+            type: "paragraph",
+            text: "In FY26 (April 2025 – March 2026), the Indian rupee depreciated approximately [9.85–9.9%](https://www.business-standard.com/markets/news/rupee-records-worst-fall-in-12-years-in-fy26-bond-yields-rise-126033001147_1.html) against the US dollar, its weakest annual performance in over a decade. It opened the year near ₹85.6 and closed around ₹94.81–94.83, after briefly breaching ₹95 and setting record lows near that level in late March 2026."
+          },
+          {
+            type: "paragraph",
+            text: "When the rupee weakens (USD/INR rises):"
+          },
+          {
+            type: "bullets",
+            items: [
+              "Importing commodities becomes more expensive in rupee terms.",
+              "Domestic (MCX) prices tend to rise even if international dollar prices remain unchanged or fall only modestly.",
+            ]
+          },
+        ]
+      },
+      {
+        heading: "What Are the Best Commodities to Trade in India? A Guide to the Indian Commodities List",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "India offers commodity derivatives across bullion, energy, base metals and agriculture."
+          },
+          {
+            type: "paragraph",
+            text: "The government has notified 104 commodities for derivatives trading. As of March 2026, 55 were actively available across BSE, MCX, NCDEX and NSE. These included 24 agricultural and 31 non-agricultural commodities, including index options."
+          },
+          {
+            type: "paragraph",
+            text: "However, contracts in 34 commodities were actually traded during FY26, according to [SEBI](https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2004.pdf)."
+          },
+          { type: "subheading", text: "Bullion Contracts in the Indian Commodities Market" },
+          {
+            type: "paragraph",
+            text: "Gold and silver are widely traded bullion commodities in India. Exchanges offer multiple contract sizes so that participants can choose exposure levels:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "NSE lists gold futures in 1 kg, mini, and 1-gram variants (along with related options).",
+              "Silver futures are available in standard, mini and micro sizes.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "In FY26, SEBI approved additional products such as options on silver micro futures and options on the MCX bullion index (MCX BULLDEX). Smaller contract sizes reduce the absolute rupee value of each price tick but do not eliminate market risk or guarantee lower percentage losses."
+          },
+          {
+            type: "paragraph",
+            text: "Traders should always check the latest contract specifications (lot size, tick size, expiry and settlement) on the respective exchange websites."
+          },
+          { type: "subheading", text: "Energy and Base Metals in the MCX Commodities List" },
+          {
+            type: "paragraph",
+            text: "Crude oil, natural gas and copper form an important part of the non-agricultural segment (primarily on MCX and NSE). Illustrative contract variations include:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "NSE crude oil futures (100 barrels) and mini contracts (10 barrels).",
+              "NSE natural gas futures (lot size typically 1,250 mmBtu).",
+              "Copper available in both futures and options.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Products approved or launched during FY26 included electricity futures, additional natural-gas variants and related energy contracts. Contract specifications (benchmark, lot size, expiry calendar and settlement method) determine risk and cash-flow characteristics; these details must be verified directly with the exchange."
+          },
+          { type: "subheading", text: "Agricultural Commodities in India: Which Contracts Are Available?" },
+          {
+            type: "paragraph",
+            text: "Agricultural commodities accounted for a very small share of overall commodity derivatives turnover in FY26 (approximately 0.1%)."
+          },
+          {
+            type: "paragraph",
+            text: "SEBI has suspended fresh derivatives trading in several major agricultural products since December 2021. The suspension has been extended and currently runs until 31 March 2027. The affected commodities include non-basmati paddy, wheat, chana, mustard seed and its products, soybean and its products, crude palm oil, and moong."
+          },
+          {
+            type: "paragraph",
+            text: "Existing positions may be squared off, but no new positions are permitted in these contracts. Other agricultural contracts (mainly on NCDEX) continue to be available for trading."
+          },
+        ]
+      },
+      {
+        heading: "How Do the Best Commodities to Trade Compare?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The following chart compares the five most traded commodities based on their FY26 price movements, sector volatility and contract variants."
+          },
+          {
+            type: "image",
+            src: "/blogs/best-commodity-to-trade-in-india/commodities-fy26-performance-volatility-contracts.jpg",
+            alt: "Infographic comparing gold, silver, natural gas, copper and crude oil based on FY26 MCX price movements, annualised sector volatility and available contract variants.",
+            caption: "Silver recorded the largest price increase among the five commodities in FY26, while the energy segment had the highest sector-index volatility. Past performance does not predict future returns."
+          },
+          {
+            type: "paragraph",
+            text: "Two points matter when comparing these commodities:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "A large price movement does not automatically mean a contract is liquid. Check live volume, market depth and bid–ask spreads.",
+              "Higher volatility creates larger price movements in both directions. It does not make a commodity automatically better for trading.",
+            ]
+          },
+        ]
+      },
+      {
+        heading: "Which Commodity Is Best for Trading Across Different Strategies?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The answer depends on your strategy, time frame and ability to manage risk. A commodity that suits an intraday trader may not be appropriate for someone holding positions for several days."
+          },
+          { type: "subheading", text: "Best Commodity for Beginners in India" },
+          {
+            type: "paragraph",
+            text: "There is no universally best commodity for beginners. New traders should compare contract size, margin requirements, liquidity and product complexity before choosing a market."
+          },
+          {
+            type: "paragraph",
+            text: "Mini and micro contracts can reduce the rupee value of each price movement. However, they do not eliminate percentage-based risk."
+          },
+          {
+            type: "paragraph",
+            text: "Beginners should also understand the difference between futures and options. Futures involve contractual obligations, while options buyers pay a premium for the right, but not the obligation, to trade. Options sellers have corresponding obligations and can face substantial losses."
+          },
+          {
+            type: "paragraph",
+            text: "Understand contract specifications and margin requirements before entering a position."
+          },
+          { type: "subheading", text: "Best Commodity for Intraday Trading in India" },
+          {
+            type: "paragraph",
+            text: "Intraday traders generally look for active contracts with sufficient liquidity, tighter spreads and adequate market depth. Gold, silver, crude oil and natural gas are worth comparing based on:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "Live traded volume and open interest.",
+              "Bid–ask spread and market depth.",
+              "Trading activity during different market sessions.",
+              "Scheduled economic announcements and commodity-related events.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Trading activity may increase when US markets are open. However, spreads can widen around major announcements, increasing execution risks."
+          },
+          {
+            type: "paragraph",
+            text: "Traders should also understand commodity market timings and the trading sessions applicable to their chosen exchange and contract."
+          },
+          { type: "subheading", text: "Best Commodities for Short-Term and Swing Trading" },
+          {
+            type: "paragraph",
+            text: "Short-term and swing traders usually hold positions overnight or for several trading sessions. This exposes them to price gaps caused by developments outside Indian market hours."
+          },
+          {
+            type: "paragraph",
+            text: "For example, US economic data can influence bullion, inventory reports can move crude oil and natural gas, and Chinese manufacturing data can affect copper."
+          },
+          {
+            type: "paragraph",
+            text: "Traders should account for these events when deciding position sizes and stop-loss levels. A stop-loss order does not guarantee execution at the specified price if the market opens beyond that level."
+          },
+          { type: "subheading", text: "Best Commodities for Hedging in India" },
+          {
+            type: "paragraph",
+            text: "Hedging involves using derivatives to reduce the impact of price changes in an existing business or investment exposure."
+          },
+          {
+            type: "paragraph",
+            text: "For example, a jeweller concerned about rising gold prices may use gold derivatives to manage higher procurement costs. Similarly, a metal processor or fuel buyer may use relevant commodity contracts to manage price uncertainty."
+          },
+          {
+            type: "paragraph",
+            text: "A hedge works only when the derivative contract matches the underlying exposure in terms of commodity, quantity, timing and settlement terms. It does not eliminate every form of risk."
+          },
+        ]
+      },
+      {
+        heading: "What Factors Should Traders Consider Before Commodity Trading in India?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Choosing a commodity involves more than looking at historical price movements. Evaluate the exact contract you plan to trade and understand how its specifications affect your capital and potential losses."
+          },
+          { type: "subheading", text: "1. Liquidity and Trading Activity" },
+          {
+            type: "paragraph",
+            text: "Commodity market liquidity refers to how easily traders can buy or sell a contract without significantly affecting its price. Turnover, traded volume and open interest provide different insights into market activity. Compare these figures with live market depth."
+          },
+          {
+            type: "paragraph",
+            text: "Low liquidity can make it harder to enter or exit at the expected price."
+          },
+          { type: "subheading", text: "2. Bid–Ask Spreads and Trading Costs" },
+          {
+            type: "paragraph",
+            text: "The bid–ask spread is the difference between the highest price a buyer is willing to pay and the lowest price a seller is willing to accept. A wider spread increases the cost of entering and exiting a position."
+          },
+          {
+            type: "paragraph",
+            text: "Also account for brokerage, exchange transaction charges, applicable taxes, commodity transaction tax and other broker charges. These expenses can significantly affect returns, particularly for frequent traders."
+          },
+          { type: "subheading", text: "3. Commodity Price Volatility" },
+          {
+            type: "paragraph",
+            text: "Commodity price volatility measures how much a commodity's price changes over a specific period."
+          },
+          {
+            type: "paragraph",
+            text: "Natural gas and crude oil belonged to the energy segment, which recorded annualised sector-index volatility of [41.7% in FY26](https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2004.pdf). The bullion index recorded 35.2%, while the metal index recorded 18.5%."
+          },
+          {
+            type: "paragraph",
+            text: "These are sector-level figures, not direct measures of individual commodity volatility. Higher volatility can mean larger potential gains but also faster and larger losses. Traders should adjust their position sizes accordingly."
+          },
+          { type: "subheading", text: "4. Lot Size, Tick Size and Margin" },
+          {
+            type: "paragraph",
+            text: "Three contract specifications directly influence the capital required:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "**Lot size:** Quantity of the commodity represented by one contract.",
+              "**Tick size:** Smallest permitted price movement.",
+              "**Margin:** Amount a trader must maintain to hold a position.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "A full-size crude oil contract and its mini variant represent different quantities. The rupee impact of a price movement will therefore differ."
+          },
+          {
+            type: "paragraph",
+            text: "Calculate potential losses based on lot size and price movement rather than looking only at the initial margin."
+          },
+          { type: "subheading", text: "5. Commodity-Specific Price Drivers" },
+          {
+            type: "paragraph",
+            text: "Different commodity segments respond to different economic developments."
+          },
+          {
+            type: "image",
+            src: "/blogs/best-commodity-to-trade-in-india/what-moves-commodity-prices.jpg",
+            alt: "Infographic explaining the main price drivers of bullion, energy and base-metal commodities, including interest rates, dollar movements, inventories, OPEC+ decisions, industrial demand and mining supply.",
+            caption: "Understanding commodity-specific price drivers can help traders assess market movements and evaluate potential risks."
+          },
+          {
+            type: "paragraph",
+            text: "Monitoring these factors helps traders understand whether a price movement is linked to a temporary event or a broader market development."
+          },
+          { type: "subheading", text: "6. Expiry, Settlement and Delivery Rules" },
+          {
+            type: "paragraph",
+            text: "Every exchange-traded commodity derivative has an expiry date and specific settlement rules. Some contracts are cash-settled, while others may involve physical delivery."
+          },
+          {
+            type: "paragraph",
+            text: "SEBI reports that gold delivery accounted for approximately 2% of the amount traded in FY26, while silver delivery accounted for approximately 0.1%."
+          },
+          {
+            type: "paragraph",
+            text: "Traders should check the latest exchange specifications for delivery obligations, settlement methods and applicable deadlines rather than assuming every contract follows the same process."
+          },
+        ]
+      },
+      {
+        heading: "How to Choose the Best Commodity to Trade in India",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Once you understand the differences between commodity markets, follow these steps to narrow your choices."
+          },
+          {
+            type: "bullets",
+            items: [
+              "**Define your trading approach:** Decide whether you want to trade intraday, hold positions for several days or use derivatives for hedging. Determine whether you are considering futures, options or an off-exchange product such as a commodity CFD.",
+              "**Check contract specifications:** Verify availability, lot size, margin, expiry, liquidity, volatility and bid–ask spread on the relevant exchange website.",
+              "**Understand price drivers:** Follow economic announcements, inventory reports, supply updates and the USD/INR exchange rate.",
+              "**Set position sizes and loss limits:** Decide how much capital you can allocate and how much you are prepared to lose on an individual trade or during a trading session.",
+              "**Practise before increasing your trading size:** Test your approach using a demo account or a very small position. Review your results before committing more capital.",
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "These steps can help you make informed decisions but cannot guarantee profitable trades. They also form the foundation of responsible commodity trading strategies."
+          },
+        ]
+      },
+      {
+        heading: "What Are the Common Commodity Trading Mistakes to Avoid?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Here are five common mistakes traders should avoid:"
+          },
+          {
+            type: "bullets",
+            items: [
+              "**Chasing sharp price movements:** Entering a trade after a strong rally or decline can expose you to buying near a peak or selling near a low.",
+              "**Confusing turnover, volume and open interest:** These measures represent different aspects of market activity and should not be treated as interchangeable.",
+              "**Ignoring contract specifications:** Overlooking lot size, margin, expiry, settlement rules and transaction costs can result in unexpected losses.",
+              "**Treating futures, options and commodity CFDs as the same product:** These instruments have different structures, costs, trading arrangements and settlement rules.",
+              "**Trading without a loss limit:** Sudden price movements can cause losses larger than expected without predefined position sizes and risk limits.",
+            ]
+          },
+        ]
+      },
+      {
+        heading: "Final Thoughts: Choosing the Best Commodity to Trade in India",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Gold, silver, natural gas, copper and crude oil were India's five most actively traded commodities by turnover in FY 2025–26."
+          },
+          {
+            type: "paragraph",
+            text: "However, high trading activity does not automatically make a commodity suitable for every trader. The right choice depends on the exact contract's liquidity, volatility, costs, lot size, margin requirements and expiry."
+          },
+          {
+            type: "paragraph",
+            text: "It is equally important to understand the factors that move prices and the risks associated with each trading instrument."
+          },
+          {
+            type: "paragraph",
+            text: "Finsai Trade offers [commodity CFDs](/commodities), including metals and energies. These are off-exchange contracts traded with the broker and are not MCX contracts. Their costs, margin requirements, leverage, trading hours, settlement arrangements and protections may differ from those of exchange-traded derivatives."
+          },
+        ]
+      },
+      {
+        heading: "Sources",
+        blocks: [
+          {
+            type: "bullets",
+            items: [
+              "[SEBI – Annual Report 2025–26, Chapter 4](https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2004.pdf)",
+              "[MCX – Q4 FY26 results press release (8 May 2026)](https://www.mcxindia.com/docs/default-source/media/press-release/english/2026/may/press-release_mcx-q4-fy26_08may2026.pdf)",
+              "[MCX – Natural gas performance review 2025–26](https://www.mcxindia.com/docs/default-source/products/energy/performance-review/performance-review-report-for-natural-gas-2025-2026.pdf)",
+              "[Motilal Oswal – Silver in FY26](https://www.motilaloswal.com/news/commodities/13087)",
+              "[The Economic Times – Copper's bull run and 2026 outlook](https://economictimes.indiatimes.com/markets/commodities/news/coppers-bull-run-not-over-yet-after-60-surge-in-2025-all-eyes-on-2026-outlook-as-analysts-predict-further-upside/articleshow/126301040.cms)",
+              "[Fortune India – Crude oil rises on MCX as West Asia tensions escalate](https://www.fortuneindia.com/business-news/crude-oil-rises-on-mcx-as-west-asia-tensions-escalate-brent-tops-105/131306)",
+              "[Business Standard – Rupee records worst fall in 12 years in FY26](https://www.business-standard.com/markets/news/rupee-records-worst-fall-in-12-years-in-fy26-bond-yields-rise-126033001147_1.html)",
+            ]
+          },
+        ]
+      },
+    ],
+    faqs: [
+      {
+        question: "Is gold or silver better for commodity trading?",
+        answer: "Neither is universally better. MCX gold futures rose approximately 66% in FY26, while silver futures rose approximately 135%. Silver experienced larger price movements, which can mean greater opportunities as well as greater losses. Compare contract sizes, margins, spreads and volatility before choosing."
+      },
+      {
+        question: "Which commodity is best for intraday trading in India?",
+        answer: "There is no fixed answer. Intraday traders generally compare gold, silver, crude oil and natural gas based on live volume, market depth, open interest and bid–ask spreads."
+      },
+      {
+        question: "What is the difference between commodity futures and options?",
+        answer: "A futures contract creates an agreement to buy or sell a specified quantity of a commodity according to predetermined contract terms. Both parties have contractual obligations. An options buyer pays a premium for the right, but not the obligation, to trade. Options sellers have corresponding obligations and can face substantial losses."
+      },
+      {
+        question: "Can beginners trade commodities in India?",
+        answer: "Eligible individuals can trade commodity derivatives through registered brokers, subject to applicable requirements. However, leverage can magnify losses. Beginners should understand contract specifications, margin requirements and settlement rules before trading."
+      },
+      {
+        question: "Which exchange offers commodity trading in India?",
+        answer: "MCX is India's largest commodity derivatives exchange by turnover. NSE, BSE and NCDEX also offer commodity derivatives, with NCDEX primarily focusing on agricultural products."
+      },
+      {
+        question: "What affects gold, silver, crude oil and natural gas prices?",
+        answer: "Gold and silver respond to interest rates, dollar movements and safe-haven demand. Silver also responds to industrial demand. OPEC+ decisions, inventories, geopolitical developments and global demand influence crude oil prices. Natural gas prices depend on weather, storage, production and LNG flows. The USD/INR exchange rate can also influence domestic prices because these commodities are largely priced internationally in US dollars."
+      },
+    ],
+    disclaimer: "CFDs are leveraged products and can result in rapid losses. This article is for educational purposes only and is not financial or trading advice. Commodity trading involves risk, and no commodity is risk-free.",
+  },
+  {
     slug: "t0-settlement-blockchain",
     category: "Trading Education",
     title: "T+0 Settlement: How Blockchain and On-Chain Rails Are Eliminating Settlement Risk",
