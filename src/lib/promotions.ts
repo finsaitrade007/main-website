@@ -1,15 +1,24 @@
 /**
- * Time-boxed promotional banners for the homepage hero slider.
+ * Time-boxed promotional slides for the homepage hero slider.
  *
  * Each promo shows only between `startsAt` and `endsAt` (inclusive start,
  * exclusive end). The check runs on the server at render time (the homepage
- * revalidates every 60s) and again in the browser, so a banner appears and
+ * revalidates every 60s) and again in the browser, so a slide appears and
  * disappears on schedule without a redeploy.
  *
  * Times carry an explicit offset. +05:30 is India Standard Time.
  */
-export type HeroPromo = {
+type PromoSchedule = {
   id: string;
+  /** ISO 8601 with offset. Shown from this moment. */
+  startsAt: string;
+  /** ISO 8601 with offset. Hidden from this moment. */
+  endsAt: string;
+};
+
+/** A finished banner image (text baked in), shown whole. */
+export type ImagePromo = PromoSchedule & {
+  kind: "image";
   image: string;
   /** Intrinsic size of `image`, used for its aspect ratio. */
   width: number;
@@ -19,15 +28,69 @@ export type HeroPromo = {
   ctaLabel: string;
   /** Small print shown under the button on phones. */
   terms: string;
-  /** ISO 8601 with offset. Shown from this moment. */
-  startsAt: string;
-  /** ISO 8601 with offset. Hidden from this moment. */
-  endsAt: string;
 };
 
+/** A full hero: an animated background with live text and a button on top. */
+export type VideoPromo = PromoSchedule & {
+  kind: "video";
+  /** 16:9 MP4 (H.264, no audio). Plays once each time the slide comes in. */
+  video: string;
+  /** Lighter encode for phones. */
+  videoMobile: string;
+  poster: string;
+  /** Describes the animation for screen readers. */
+  alt: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  ctaLabel: string;
+  href: string;
+  terms: string;
+  /**
+   * Phones (≤700px) build the scene from layers instead, so nothing is cropped:
+   * a looping background with the offer artwork (transparent PNG) under the text.
+   */
+  mobile?: {
+    background: string;
+    backgroundPoster: string;
+    figure: string;
+    figureWidth: number;
+    figureHeight: number;
+  };
+};
+
+export type HeroPromo = ImagePromo | VideoPromo;
+
 export const HERO_PROMOS: HeroPromo[] = [
-  // Removed from the site on request (3 Dec 2026). Uncomment to bring it back.
+  // New Year Trading Boost: the animated hero from the Finsai.fig design (Version 2).
+  {
+    kind: "video",
+    id: "new-year-trading-boost-2026-hero",
+    video: "/promotions/new-year-boost-25-hero.mp4",
+    videoMobile: "/promotions/new-year-boost-25-hero-mobile.mp4",
+    poster: "/promotions/new-year-boost-25-hero-poster.jpg",
+    alt: "25% bonus, up to $5,000: a rising candlestick chart beside a trader sitting on a giant 25% with a gift box.",
+    eyebrow: "3 Dec 2026 – 1 Jan 2027",
+    title: "New Year Trading Boost",
+    subtitle: "On your first deposit",
+    ctaLabel: "Smart Choice Account",
+    href: "https://fx.finsaitrade.com/auth/register",
+    terms: "*T&C apply.",
+    // FinsaiUpdated.fig, "Version 3 / Mobile · 390".
+    mobile: {
+      background: "/promotions/new-year-boost-bg-mobile.mp4",
+      backgroundPoster: "/promotions/new-year-boost-bg-mobile-poster.jpg",
+      figure: "/promotions/new-year-boost-25-figure.png",
+      figureWidth: 1549,
+      figureHeight: 1015,
+    },
+    startsAt: "2026-12-03T00:00:00+05:30",
+    // Last moment shown: 1 Jan 2027, 11:59:59 PM IST.
+    endsAt: "2027-01-02T00:00:00+05:30",
+  },
+  // The earlier static banner, removed on request (3 Dec 2026). Kept for reference.
   // {
+  //   kind: "image",
   //   id: "new-year-trading-boost-2026",
   //   image: "/promotions/new-year-trading-boost-25-bonus.jpg",
   //   width: 1774,
@@ -37,7 +100,6 @@ export const HERO_PROMOS: HeroPromo[] = [
   //   ctaLabel: "Claim 25% Bonus",
   //   terms: "Smart Choice account only. *T&C apply.",
   //   startsAt: "2026-12-03T00:00:00+05:30",
-  //   // Last moment shown: 1 Jan 2027, 11:59:59 PM IST.
   //   endsAt: "2027-01-02T00:00:00+05:30",
   // },
 ];

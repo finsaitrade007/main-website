@@ -3902,3 +3902,227 @@ body {
     transition: none;
   }
 }
+
+/* ── Animated promo hero (Finsai.fig, "Version 2") ──
+   The 16:9 clip is pinned to the right at the hero's full height, so the whole
+   composition (chart, 25%, "Upto $5000") stays in view at any width; the text
+   sits on its darkened left side. */
+.hero-vpromo {
+  position: relative;
+  height: 777px;
+  overflow: hidden;
+  background: #050208;
+}
+.hero-vpromo__media {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+}
+.hero-vpromo__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Figma: dark on the left behind the text, fading out across the clip. Ends a
+   little sooner than the Figma (80%) so "BONUS / Upto $5000" stays bright, and
+   tinted to the page colour so it melts into the background on wide screens. */
+.hero-vpromo__shade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(90deg, #050208 18%, rgba(5, 2, 8, 0.82) 32%, rgba(5, 2, 8, 0) 54%);
+  pointer-events: none;
+}
+.hero-vpromo__edge {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: 0;
+  height: 23px;
+  background: #050208;
+  filter: blur(22px);
+  pointer-events: none;
+}
+.hero-vpromo__content {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 24px 0 max(24px, calc((100% - 1440px) / 2 + 107px));
+  box-sizing: border-box;
+}
+.hero-vpromo__eyebrow {
+  margin: 0;
+  font-family: var(--font-inter), 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 32px;
+  color: #fff;
+}
+.hero-vpromo__title {
+  margin: 0;
+  max-width: 540px;
+  font-family: var(--font-sora), 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 65px;
+  line-height: 61.6px;
+  letter-spacing: -0.56px;
+  color: #fff;
+}
+.hero-vpromo__subtitle {
+  margin: 17px 0 0;
+  padding: 2px 0 2px 19px;
+  border-left: 4px solid #1F8FD9;
+  font-family: var(--font-inter), 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 33px;
+  color: #E0E0E0;
+}
+.hero-vpromo__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: 58px;
+}
+.hero-vpromo__cta {
+  padding: 0 26px 0 18px;
+}
+.hero-vpromo__terms {
+  font-family: var(--font-sora), 'Sora', sans-serif;
+  font-weight: 300;
+  font-size: 13px;
+  color: #fff;
+}
+
+/* Slide indicators sit under the text column on desktop, clear of the offer in the clip. */
+@media (min-width: 1025px) {
+  .hero-slider__controls {
+    left: max(24px, calc((100% - 1440px) / 2 + 107px));
+    bottom: 64px;
+    transform: none;
+  }
+}
+
+.hero-vpromo__bg,
+.hero-vpromo__figure {
+  display: none;
+}
+
+/* Tablets (FinsaiUpdated.fig, "Version 3 / iPad · 834"): the clip runs edge to
+   edge in the lower part of the hero, fading in at its top, with the text
+   left-aligned over its upper-left corner. */
+@media (max-width: 1024px) {
+  .hero-vpromo {
+    height: auto;
+    min-height: 680px;
+  }
+  .hero-vpromo__media {
+    top: auto;
+    right: auto;
+    left: -4.2%;
+    bottom: 24px;
+    width: 108.4%;
+    height: auto;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 20%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 20%);
+  }
+  .hero-vpromo__shade {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    background: linear-gradient(90deg, rgba(5, 2, 8, 0.6) 0%, rgba(5, 2, 8, 0) 58%);
+  }
+  .hero-vpromo__content {
+    justify-content: flex-start;
+    padding: 140px 40px 0;
+  }
+  .hero-vpromo__title {
+    font-size: 52px;
+    line-height: 62px;
+    max-width: 420px;
+  }
+  .hero-vpromo__subtitle {
+    margin-top: 10px;
+  }
+  .hero-vpromo__actions {
+    margin-top: 13px;
+  }
+}
+
+/* Phones (FinsaiUpdated.fig, "Version 3 / Mobile · 390"): a looping background
+   fills the hero, the text sits top-left, and the offer artwork follows it at
+   full width, so the whole of "25% BONUS *Upto $5000" is always in view. */
+@media (max-width: 700px) {
+  .hero-vpromo {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding-bottom: 48px;
+  }
+  .hero-vpromo--layered .hero-vpromo__media {
+    display: none;
+  }
+  .hero-vpromo__bg {
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+  .hero-vpromo__bg .hero-vpromo__video {
+    object-position: 50% 35%;
+  }
+  .hero-vpromo__shade {
+    background: linear-gradient(
+      180deg,
+      rgba(5, 2, 8, 0.45) 0%,
+      rgba(5, 2, 8, 0) 26%,
+      rgba(5, 2, 8, 0) 44%,
+      #050208 88%
+    );
+  }
+  /* When the slide is taller than its content (both slides share a height),
+     the spare room goes above the artwork, which stays by the slide dots. */
+  .hero-vpromo__content {
+    position: relative;
+    inset: auto;
+    flex: 1 0 auto;
+    padding: 104px 20px 0;
+  }
+  .hero-vpromo__eyebrow {
+    line-height: 32px;
+  }
+  .hero-vpromo__title {
+    font-size: clamp(34px, 11.5vw, 45px);
+    line-height: 1.2;
+    max-width: 350px;
+  }
+  .hero-vpromo__subtitle {
+    font-size: clamp(18px, 5.6vw, 22px);
+  }
+  .hero-vpromo__actions {
+    gap: 10px 14px;
+  }
+  .hero-vpromo__cta {
+    padding: 0 22px 0 16px;
+    font-size: 14px;
+  }
+  .hero-vpromo__figure {
+    display: block;
+    /* Nearly edge to edge, as in the design; centred once it hits its cap. */
+    width: calc(100% + 30px);
+    max-width: 560px;
+    height: auto;
+    margin: auto 0 0 max(-20px, calc((100% - 560px) / 2));
+    pointer-events: none;
+  }
+}

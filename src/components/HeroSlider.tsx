@@ -9,9 +9,15 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { isPromoLive, type HeroPromo } from "@/lib/promotions";
+import {
+  isPromoLive,
+  type HeroPromo,
+  type ImagePromo,
+  type VideoPromo,
+} from "@/lib/promotions";
 
-const AUTOPLAY_MS = 7000;
+// Each slide holds for 8s, as in the Figma prototype.
+const AUTOPLAY_MS = 8000;
 const SWIPE_PX = 50;
 
 type Props = {
@@ -41,7 +47,7 @@ function Chevron({ dir }: { dir: "left" | "right" }) {
   );
 }
 
-function PromoSlide({ promo, priority }: { promo: HeroPromo; priority: boolean }) {
+function ImagePromoSlide({ promo, priority }: { promo: ImagePromo; priority: boolean }) {
   return (
     <a href={promo.href} className="hero-promo" draggable={false}>
       {/* Blurred copy fills whatever the banner's 2:1 frame leaves uncovered. */}
@@ -72,6 +78,128 @@ function PromoSlide({ promo, priority }: { promo: HeroPromo; priority: boolean }
         <span className="hero-promo__terms">{promo.terms}</span>
       </span>
     </a>
+  );
+}
+
+function LayersIcon() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83zM2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+const PHONE_QUERY = "(max-width: 700px)";
+
+/**
+ * The animated hero. On tablets and desktops the composite clip (a short
+ * push-in that ends zoomed) plays once from the start each time the slide comes
+ * in, then holds its last frame. On phones the scene is built from layers: a
+ * looping background with the offer artwork under the text. Only the clip for
+ * the current screen is loaded. Reduced motion shows the posters.
+ */
+function VideoPromoSlide({
+  promo,
+  active,
+  reducedMotion,
+}: {
+  promo: VideoPromo;
+  active: boolean;
+  reducedMotion: boolean;
+}) {
+  const wideRef = useRef<HTMLVideoElement>(null);
+  const phoneRef = useRef<HTMLVideoElement>(null);
+  const [phone, setPhone] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia(PHONE_QUERY);
+    const on = () => setPhone(mq.matches);
+    on();
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+
+  useEffect(() => {
+    const usePhone = phone && !!promo.mobile;
+    const play = usePhone ? phoneRef.current : wideRef.current;
+    const idle = usePhone ? wideRef.current : phoneRef.current;
+    idle?.pause();
+    if (!play) return;
+    if (active && !reducedMotion) {
+      // The background loop carries on where it was; the composite restarts.
+      if (!usePhone) play.currentTime = 0;
+      // Autoplay can be refused (data saver, low power); the poster stays.
+      play.play().catch(() => {});
+    } else {
+      play.pause();
+    }
+  }, [active, reducedMotion, phone, promo.mobile]);
+
+  const m = promo.mobile;
+
+  return (
+    <div className={`hero-vpromo${m ? " hero-vpromo--layered" : ""}`}>
+      <div className="hero-vpromo__media">
+        <video
+          ref={wideRef}
+          className="hero-vpromo__video"
+          muted
+          playsInline
+          preload="none"
+          poster={promo.poster}
+          aria-label={promo.alt}
+        >
+          <source src={promo.videoMobile} type="video/mp4" media="(max-width: 1024px)" />
+          <source src={promo.video} type="video/mp4" />
+        </video>
+      </div>
+      {m ? (
+        <div className="hero-vpromo__bg" aria-hidden="true">
+          <video
+            ref={phoneRef}
+            className="hero-vpromo__video"
+            muted
+            loop
+            playsInline
+            preload="none"
+            poster={m.backgroundPoster}
+          >
+            <source src={m.background} type="video/mp4" />
+          </video>
+        </div>
+      ) : null}
+      <div className="hero-vpromo__shade" aria-hidden="true" />
+      <div className="hero-vpromo__edge" aria-hidden="true" />
+
+      <div className="hero-vpromo__content">
+        <p className="hero-vpromo__eyebrow">{promo.eyebrow}</p>
+        <h2 className="hero-vpromo__title">{promo.title}</h2>
+        <p className="hero-vpromo__subtitle">{promo.subtitle}</p>
+        <div className="hero-vpromo__actions">
+          <a href={promo.href} className="hero-cta hero-cta--primary hero-vpromo__cta">
+            <LayersIcon />
+            {promo.ctaLabel}
+          </a>
+          <span className="hero-vpromo__terms">{promo.terms}</span>
+        </div>
+        {m ? (
+          <Image
+            className="hero-vpromo__figure"
+            src={m.figure}
+            alt={promo.alt}
+            width={m.figureWidth}
+            height={m.figureHeight}
+            sizes="(max-width: 700px) 100vw, 1px"
+          />
+        ) : null}
+      </div>
+    </div>
   );
 }
 
@@ -132,7 +260,18 @@ export default function HeroSlider({ promos, initialLiveIds, children }: Props) 
   if (live.length === 0) return <>{children}</>;
 
   const slides: ReactNode[] = [
-    ...live.map((p, i) => <PromoSlide key={p.id} promo={p} priority={i === 0} />),
+    ...live.map((p, i) =>
+      p.kind === "video" ? (
+        <VideoPromoSlide
+          key={p.id}
+          promo={p}
+          active={i === current}
+          reducedMotion={reducedMotion}
+        />
+      ) : (
+        <ImagePromoSlide key={p.id} promo={p} priority={i === 0} />
+      ),
+    ),
     ...Children.toArray(children),
   ];
 
