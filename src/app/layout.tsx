@@ -62,6 +62,7 @@ export const metadata: Metadata = {
     other: {
       "p:domain_verify": "8ef6f1756584a342d0a675cd9b058915", // Pinterest
       "facebook-domain-verification": "yr904b8iia11rh0vfvp29sr8ee0e65", // Facebook / Meta
+      "business-profile-verification": "1YZpG_uTbYff-ijoTsvCg8r_Bbf8l4RVEwLZLyPhVnU", // Business profile
     },
   },
 };
