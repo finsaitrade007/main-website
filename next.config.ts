@@ -9,6 +9,12 @@ const EMAIL_ASSETS_ORIGIN = (process.env.EMAIL_ASSETS_ORIGIN || "https://partner
 
 const nextConfig: NextConfig = {
   images: {
+    // Serve images from their own /public URLs instead of /_next/image?url=…
+    // Cloudflare's bot challenge (Dec 2026) intercepts /_next/image requests
+    // and returns an HTML challenge page, which shows as a broken image.
+    // Static file paths are not challenged. Turn this back off once the
+    // Cloudflare zone skips the challenge for /_next/image.
+    unoptimized: true,
     // Next 16 whitelists quality values and defaults to 75, which visibly
     // softens these illustrations. Allow lossless-grade 100.
     qualities: [75, 100],
