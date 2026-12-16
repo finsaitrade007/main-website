@@ -59,6 +59,335 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    "slug": "how-to-trade-fomc-meetings",
+    "category": "Trading Education",
+    "title": "How to Trade FOMC Meetings: Strategies for Gold, Forex and Nifty",
+    "excerpt": "How FOMC meetings move gold, forex, USD/INR and the Nifty, with the 2027 meeting schedule in IST, hawkish vs dovish signals and a step-by-step plan for trading Fed decisions.",
+    "image": "/blogs/how-to-trade-fomc-meetings/banner-how-to-trade-fomc-meetings-16x9.jpg",
+    "readTime": "9 min read",
+    "publishedAt": "2026-12-16",
+    "author": "Finsai Trade Research",
+    "cta": {
+      "heading": "Trade gold, forex and indices from one account",
+      "text": "Access gold, major currency pairs and index CFDs on MetaTrader 5, with stop-loss and take-profit orders built in. CFDs are leveraged and can result in rapid losses, so practise on a demo account first.",
+      "primary": {
+        "label": "Open a Trading Account",
+        "href": "https://fx.finsaitrade.com/auth/register"
+      },
+      "secondary": {
+        "label": "Explore Forex",
+        "href": "/forex"
+      }
+    },
+    "metaTitle": "How to Trade FOMC Meetings: Strategies for Gold, Forex and Nifty",
+    "metaDescription": "Learn how FOMC meetings affect gold, forex, USD/INR and the Nifty. See the 2027 FOMC schedule in IST, hawkish vs dovish signals and a step-by-step FOMC trading strategy.",
+    "sections": [
+      {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The FOMC is the monetary policy-making body of the US Federal Reserve (Fed). It meets eight times a year to decide key monetary policy measures, including changes to the federal funds interest rate. To trade it, compare the Fed's decision and tone with what markets already expect. A more hawkish-than-expected Fed can lift the US dollar and pressure gold and equities, while a more dovish tone can do the reverse. Because volatility can spike around the 2:00 p.m. ET release, which is about 12:30 a.m. IST, risk management often matters more than predicting the result."
+          },
+          {
+            "type": "paragraph",
+            "text": "FOMC meetings rank among the most watched events in global trading. A single decision by the US Federal Reserve can move gold, the dollar, USD/INR and the Nifty within minutes, sometimes in opposite directions. This guide explains, in plain English, what happens at an FOMC meeting, how it can affect gold, forex and Indian equities, and how traders approach these events with a clear plan."
+          }
+        ]
+      },
+      {
+        "heading": "Key takeaways",
+        "blocks": [
+          {
+            "type": "bullets",
+            "items": [
+              "An FOMC meeting sets US interest rates and can potentially move gold, forex and the indices.",
+              "Markets react to the gap between the decision and expectations, not just the headline number.",
+              "A hawkish Fed can support the dollar and pressure gold and equities; a dovish Fed can do the reverse.",
+              "For Indian traders, the decision lands late at night, at about 12:30 a.m. or 11:30 p.m. IST, so overnight planning matters.",
+              "Managing risk with smaller size, stop-losses and a clear plan often matters more than predicting the outcome."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What is an FOMC meeting?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The FOMC (Federal Open Market Committee) is the part of the US Federal Reserve that decides US interest rates. It meets eight times a year, about every six weeks, and each meeting ends with a decision on the federal funds rate, the benchmark US short-term interest rate."
+          },
+          {
+            "type": "paragraph",
+            "text": "Because the US dollar underpins global trade, commodities and capital flows, these decisions can ripple far beyond America. A shift in US rates can change the appeal of the dollar, the pull of gold, and the flow of foreign money into markets such as India."
+          },
+          {
+            "type": "paragraph",
+            "text": "As of late 2026, the Fed's target range stood at 3.75%–4.00%, after a 25-basis-point hike in September 2026 and a hold in October. At the October 2026 meeting, the committee kept rates steady, a reminder that even a \"no change\" decision can carry a hawkish or dovish message."
+          }
+        ]
+      },
+      {
+        "heading": "Why do FOMC meetings matter for traders?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FOMC meetings matter because they can reset expectations for the world's most important interest rate, and markets trade on expectations."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before each meeting, traders and economists estimate the likely outcome. Prices often move not on the decision itself, but on how it compares with those expectations. A rate cut that markets fully expected may cause little reaction, while an unexpected change in the Fed's tone can trigger sharp, fast moves across gold, currencies and indices."
+          },
+          {
+            "type": "paragraph",
+            "text": "For Indian traders, FOMC decisions also shape the backdrop for the rupee and for foreign investment flows into the Nifty, two forces that can matter as much as domestic news."
+          }
+        ]
+      },
+      {
+        "heading": "When is the next FOMC meeting? 2026 schedule and IST timing",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The FOMC met eight times in 2026, with the final meeting on 8–9 December. The policy decision is released at 2:00 p.m. US Eastern Time on the second day, which falls around 12:30 a.m. IST in the US winter."
+          },
+          {
+            "type": "image",
+            "src": "/blogs/how-to-trade-fomc-meetings/fomc-meeting-schedule-2027-ist.jpg",
+            "alt": "2027 FOMC meeting schedule showing Federal Reserve decision dates and approximate announcement timings in Indian Standard Time.",
+            "caption": "Track the eight FOMC meetings in 2027 and check when each Fed rate decision is expected in India."
+          },
+          {
+            "type": "paragraph",
+            "text": "Four of the meetings (March, June, September and December) also include the dot plot and updated economic projections, which tend to draw extra attention. The Fed chair (now Kevin Warsh) holds a press conference about 30 minutes after each decision. The 2027 schedule is tentative but begins on 26–27 January 2027. You can follow upcoming releases on our [economic calendar](/tools/economic-calendar)."
+          }
+        ]
+      },
+      {
+        "heading": "What happens during an FOMC meeting? The four parts",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An FOMC announcement has four parts that traders watch closely:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The rate decision:** up, down or unchanged.",
+              "**The policy statement:** explains the move and signals the likely path ahead. Even small wording changes can carry weight.",
+              "**The dot plot:** released quarterly, showing where each official expects rates to go.",
+              "**The press conference:** the chair answers questions, and a single sentence can shift markets more than the decision itself."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The core idea: markets price in an expected outcome before the meeting. Prices often react to the gap between expectation and reality, not the headline decision alone."
+          }
+        ]
+      },
+      {
+        "heading": "What is the dot plot?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The dot plot is a chart in the Fed's quarterly Summary of Economic Projections that shows where each FOMC member expects interest rates to sit in the coming years. Traders use it to gauge the likely direction and pace of future rate moves, which can matter more than the single decision in front of them."
+          }
+        ]
+      },
+      {
+        "heading": "Hawkish vs dovish Fed: what's the difference?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A hawkish Fed leans toward higher rates to control inflation, which can support the dollar and pressure gold and equities. A dovish Fed leans toward lower rates to support growth, which can weaken the dollar and support gold and equities."
+          },
+          {
+            "type": "image",
+            "src": "/blogs/how-to-trade-fomc-meetings/hawkish-vs-dovish-fed-market-reaction.jpg",
+            "alt": "Comparison of hawkish and dovish Federal Reserve policies showing their potential impact on the US dollar, gold prices and equity indices such as the Nifty.",
+            "caption": "A hawkish Fed may support the US dollar and pressure gold, while a dovish stance may support gold and equities."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tone can matter as much as the number. A cut paired with cautious guidance can still read as hawkish, while a hold with soft language can read as dovish. This is why experienced traders wait for the statement and press conference before committing."
+          }
+        ]
+      },
+      {
+        "heading": "How do FOMC meetings affect gold?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FOMC meetings can affect [gold](/metals) because gold pays no interest and competes with yield-bearing assets. When the Fed signals higher-for-longer rates, gold can lose some appeal; a dovish turn can support it."
+          },
+          {
+            "type": "paragraph",
+            "text": "2026 showed how large these swings can be. Gold set a record high of $5,590–5,595 an ounce in late January 2026, then eased to around $3,700 by late November, a fall of roughly a third, as the Fed moved from cutting rates toward a firmer stance."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Also read:** [Gold in H2 2026: Why Prices Fell and What CFD Traders Should Watch Now](/blogs/gold-h2-2026-why-prices-fell-cfd-traders)"
+          },
+          {
+            "type": "paragraph",
+            "text": "A stronger dollar, which can follow a hawkish Fed, may also make dollar-priced gold costlier in other currencies, adding to the pressure. The relationship is not mechanical, though. Safe-haven demand, central-bank buying and geopolitics can all pull gold in their own direction, which is why a hawkish Fed does not always weigh on the metal."
+          }
+        ]
+      },
+      {
+        "heading": "How do FOMC meetings affect forex and USD/INR?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FOMC meetings affect [forex](/forex) because interest-rate expectations are a major driver of currency values. Higher US rates can strengthen the dollar as capital seeks better returns, which may weigh on currencies like the Indian rupee."
+          },
+          {
+            "type": "paragraph",
+            "text": "The USD/INR pair shows the link. The rupee weakened to a record closing low near 96.9 per dollar in October 2026, then recovered to around 93 by late November as foreign inflows returned. Market commentary flagged the December FOMC as a key factor for the pair's next move."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Reserve Bank of India can also step in to smooth sharp rupee moves, so FOMC effects on USD/INR may be softened or delayed by domestic policy. For traders, this means watching both the Fed and the RBI, rather than the US decision alone."
+          }
+        ]
+      },
+      {
+        "heading": "How do FOMC meetings affect the Nifty?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FOMC meetings can affect the Nifty because Indian equities are sensitive to global liquidity and foreign investor flows. A dovish Fed can encourage risk-taking and foreign buying, while a hawkish surprise can prompt caution."
+          },
+          {
+            "type": "paragraph",
+            "text": "Flows can matter as much as rates. The Nifty 50 rose about 13.4% in November 2026, its best November since 2005, supported by record foreign inflows of over $16–17bn, a steadier rupee and softer oil, closing near 25,600."
+          },
+          {
+            "type": "image",
+            "src": "/blogs/how-to-trade-fomc-meetings/nifty-50-chart-sep-dec-2026.jpg",
+            "alt": "Nifty 50 price chart from September to early December 2026, showing a sharp rally through November to around 25,600.",
+            "caption": "Nifty 50, September to early December 2026. Source: TradingView."
+          },
+          {
+            "type": "paragraph",
+            "text": "Whether such inflows continue can depend partly on the Fed's signals, since higher US returns can pull global money away from emerging markets."
+          }
+        ]
+      },
+      {
+        "heading": "How to trade FOMC meetings: a step-by-step approach",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Most FOMC trading approaches split into three stages (before, during and after the announcement) with risk control at every step."
+          },
+          {
+            "type": "image",
+            "src": "/blogs/how-to-trade-fomc-meetings/how-to-trade-fomc-before-during-after.jpg",
+            "alt": "Three-stage FOMC trading strategy showing preparation before the announcement, monitoring market reactions during the event and reviewing trades afterwards.",
+            "caption": "A structured trading plan can help traders prepare for volatility before, during and after an FOMC announcement."
+          },
+          {
+            "type": "subheading",
+            "text": "Before the meeting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Check market expectations using rate-probability tools and economist previews. Consider reducing position sizes, as volatility can widen spreads and cause price gaps. Mark key support and resistance levels on gold, USD/INR and the Nifty. Prepare for different outcomes, whether the decision is hawkish, dovish or in line with expectations."
+          },
+          {
+            "type": "subheading",
+            "text": "During the announcement"
+          },
+          {
+            "type": "paragraph",
+            "text": "Avoid chasing the initial price spike, as it may reverse quickly. Read the policy statement and watch the press conference for further clues. At quarterly meetings, monitor the dot plot for signals about the possible path of interest rates."
+          },
+          {
+            "type": "subheading",
+            "text": "After the meeting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Look for a clearer market direction once the initial reaction settles. Keep stop-losses in place, as market reactions may continue over the next few sessions. Review what moved the markets and why to improve your approach next time."
+          }
+        ]
+      },
+      {
+        "heading": "How to manage risk around FOMC meetings",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Risk management around FOMC meetings centres on smaller positions, defined stop-losses and preparing for wider spreads."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Use sensible position sizes and set stop-losses before the release.",
+              "Expect wider spreads, slippage and fast price gaps around 2:00 p.m. ET.",
+              "Risk only a small, fixed share of capital on any single event.",
+              "Consider staying flat if the outcome looks too uncertain to trade."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A regulated multi-asset platform can make this easier. [Finsai Trade](/), for example, lets retail traders access gold, forex and [index](/indices) markets from a single account, with tools such as stop-losses, helpful when one event moves several markets at once. Choosing a regulated broker and understanding how leverage works can also reduce avoidable risk."
+          }
+        ]
+      },
+      {
+        "heading": "Common FOMC trading mistakes to avoid",
+        "blocks": [
+          {
+            "type": "bullets",
+            "items": [
+              "**Trading the first candle.** The knee-jerk move often reverses once the statement is digested.",
+              "**Ignoring expectations.** A rate cut can still sink an asset if markets wanted a bigger move.",
+              "**Over-leveraging into the event,** which can turn a normal swing into a large loss.",
+              "**Forgetting the press conference,** where the chair's tone can overrule the written statement.",
+              "**Trading without a plan,** then reacting emotionally to the first move."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Final thoughts",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FOMC meetings link a single US interest-rate decision to markets worldwide. For traders in gold, forex and the Nifty, the goal isn't to guess the Fed, but to understand expectations, read the tone and manage risk amid volatility. Approached that way, each meeting can become a clearer, more manageable event rather than a source of surprise."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What time is the FOMC decision in India?",
+        "answer": "Around 12:30 a.m. IST during US winter, or roughly 11:30 p.m. IST during US summer, with the press conference about 30 minutes later."
+      },
+      {
+        "question": "How many FOMC meetings are there each year?",
+        "answer": "Eight, roughly every six weeks. Four of them include the dot plot and updated economic projections."
+      },
+      {
+        "question": "Does the FOMC always move markets?",
+        "answer": "No. When the decision matches expectations, the reaction can be small. Surprises in tone or guidance tend to cause the biggest moves."
+      },
+      {
+        "question": "Which markets react most to the FOMC?",
+        "answer": "Gold, the US dollar and major currency pairs such as USD/INR often react first, with equity indices like the Nifty following as foreign flows adjust."
+      },
+      {
+        "question": "What is a hawkish Fed?",
+        "answer": "A Fed leaning toward higher rates or fewer cuts to control inflation. This stance can support the dollar and weigh on gold and equities."
+      },
+      {
+        "question": "Can beginners trade FOMC meetings?",
+        "answer": "They can, but the high volatility can be challenging. Many newer traders prefer to watch the event, use small positions, or wait until the trend becomes clearer."
+      }
+    ],
+    "disclaimer": "This article is for education only. It is not investment advice or a recommendation to buy or sell anything. Trading gold, forex, CFDs and indices is risky, and leverage can magnify losses. You can lose more than you deposit. Prices can gap and spreads can widen around events like FOMC meetings. Past performance does not guarantee future results. Figures are as of the dates stated. Seek independent advice if needed."
+  },
+  {
     slug: "best-commodity-to-trade-in-india",
     category: "Trading Education",
     title: "Best Commodity to Trade in India: 5 Most-Traded Commodities",
