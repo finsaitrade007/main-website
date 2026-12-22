@@ -170,14 +170,27 @@ function Block({ block, headingId }: { block: BlogBlock; headingId?: string }) {
     case "image":
       return (
         <figure className={s.figure}>
-          <Image
-            src={block.src}
-            alt={block.alt}
-            width={1400}
-            height={788}
-            sizes="(max-width: 860px) 100vw, 780px"
-            className={s.figureImg}
-          />
+          {block.href ? (
+            <Link href={block.href} className={s.figureLink}>
+              <Image
+                src={block.src}
+                alt={block.alt}
+                width={block.width ?? 1400}
+                height={block.height ?? 788}
+                sizes="(max-width: 860px) 100vw, 780px"
+                className={s.figureImg}
+              />
+            </Link>
+          ) : (
+            <Image
+              src={block.src}
+              alt={block.alt}
+              width={block.width ?? 1400}
+              height={block.height ?? 788}
+              sizes="(max-width: 860px) 100vw, 780px"
+              className={s.figureImg}
+            />
+          )}
           {block.caption ? <figcaption className={s.figcaption}>{renderInline(block.caption)}</figcaption> : null}
         </figure>
       );
