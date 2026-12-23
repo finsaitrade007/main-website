@@ -446,13 +446,31 @@ function ContactForm({
         }
       }
 
-      const res = await fetch("/api/contact", { method: "POST", body: fd });
-      const data = (await res.json().catch(() => ({}))) as {
+      let res: Response;
+      try {
+        res = await fetch("/api/contact", { method: "POST", body: fd });
+      } catch {
+        throw new Error(
+          "Could not reach our server. Check your connection and try again, or email support@finsaitrade.com.",
+        );
+      }
+      const data = (await res.json().catch(() => null)) as {
         ok?: boolean;
         error?: string;
-      };
+      } | null;
+      if (!data) {
+        // Not our API's JSON: the request was stopped before reaching the
+        // site, usually by Cloudflare's security check (403 + cf-mitigated).
+        throw new Error(
+          res.status === 403 || res.headers.get("cf-mitigated")
+            ? "Our security check stopped this message. Please refresh the page and send it again, or email support@finsaitrade.com."
+            : "Could not send your message. Please try again, or email support@finsaitrade.com.",
+        );
+      }
       if (!res.ok || !data.ok) {
-        throw new Error(data.error ?? "Could not send your message.");
+        throw new Error(
+          data.error ?? "Could not send your message. Please try again, or email support@finsaitrade.com.",
+        );
       }
       formEl.reset();
       setAccepted(false);

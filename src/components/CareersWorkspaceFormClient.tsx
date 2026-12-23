@@ -341,11 +341,26 @@ function ApplicationForm({
         }
       }
 
-      const res = await fetch("/api/contact", { method: "POST", body: fd });
-      const data = (await res.json().catch(() => ({}))) as {
+      let res: Response;
+      try {
+        res = await fetch("/api/contact", { method: "POST", body: fd });
+      } catch {
+        throw new Error(
+          "Could not reach our server. Check your connection and try again.",
+        );
+      }
+      const data = (await res.json().catch(() => null)) as {
         ok?: boolean;
         error?: string;
-      };
+      } | null;
+      if (!data) {
+        // Stopped before reaching the site, usually by Cloudflare's security check.
+        throw new Error(
+          res.status === 403 || res.headers.get("cf-mitigated")
+            ? "Our security check stopped this application. Please refresh the page and send it again."
+            : "Could not send your application. Please try again.",
+        );
+      }
       if (!res.ok || !data.ok) {
         throw new Error(data.error ?? "Could not send your application.");
       }
