@@ -3764,6 +3764,12 @@ body {
 .hero-promo__mobile {
   display: none;
 }
+/* Desktop and tablet: the banner's edges fade to this colour, so a solid slide
+   background makes any letterboxing invisible (no blurred side bars). */
+@media (min-width: 769px) {
+  .hero-promo { background: #04112a; }
+  .hero-promo__fill { display: none; }
+}
 
 .hero-slider__arrow {
   position: absolute;
