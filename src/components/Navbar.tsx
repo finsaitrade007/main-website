@@ -347,7 +347,7 @@ export default function Navbar() {
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-3">
             <Link
-              href="https://fx.finsaitrade.com/auth/login"
+              href="https://portal.finsaitrade.com/login"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -373,7 +373,7 @@ export default function Navbar() {
               Login
             </Link>
             <Link
-              href="https://fx.finsaitrade.com/auth/register"
+              href="https://portal.finsaitrade.com/register"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -440,7 +440,7 @@ export default function Navbar() {
             ))}
             <div className="flex gap-3 mt-2 pt-3 border-t border-white/10">
               <Link
-                href="https://fx.finsaitrade.com/auth/login"
+                href="https://portal.finsaitrade.com/login"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 text-center btn-primary text-sm justify-center"
@@ -448,7 +448,7 @@ export default function Navbar() {
                 Login
               </Link>
               <Link
-                href="https://fx.finsaitrade.com/auth/register"
+                href="https://portal.finsaitrade.com/register"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 text-center btn-secondary text-sm justify-center"

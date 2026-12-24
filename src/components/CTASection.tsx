@@ -33,9 +33,9 @@ const FALLBACK: Pick<
   ctaFooterText:
     "Trading Forex and CFDs involves significant risk and may not be suitable for all investors. Please\nensure you fully understand the risks involved.",
   ctaButton1Label: "Start Trading",
-  ctaButton1Href: "https://fx.finsaitrade.com/auth/register",
+  ctaButton1Href: "https://portal.finsaitrade.com/register",
   ctaButton2Label: "Try Demo",
-  ctaButton2Href: "https://fx.finsaitrade.com/auth/register",
+  ctaButton2Href: "https://portal.finsaitrade.com/register",
   ctaButton3Label: "Contact Us",
   ctaButton3Href: "/contactus",
 };

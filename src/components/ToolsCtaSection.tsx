@@ -11,7 +11,7 @@ export default function ToolsCtaSection() {
           Open a live account or start with a demo account and explore global
           markets with Finsai Trade at your pace, on your terms.
         </p>
-        <Link href="https://fx.finsaitrade.com/auth/register" className="tl-btn-pill">
+        <Link href="https://portal.finsaitrade.com/register" className="tl-btn-pill">
           Open Live Account
         </Link>
       </div>

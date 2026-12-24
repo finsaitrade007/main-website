@@ -10,7 +10,7 @@ import { BLOG_POSTS, type BlogCta, type BlogPost } from "@/lib/blogs";
 
 export const BLOG_PAGE_SIZE = 6;
 
-export const REGISTER_URL = "https://fx.finsaitrade.com/auth/register";
+export const REGISTER_URL = "https://portal.finsaitrade.com/register";
 
 /* -------------------------------- Ordering -------------------------------- */
 

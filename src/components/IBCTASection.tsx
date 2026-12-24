@@ -38,7 +38,7 @@ const FALLBACK: Pick<
   ctaButton2Label: "Talk to Us",
   ctaButton2Href: "/contactus",
   ctaButton3Label: "Start a Demo Account",
-  ctaButton3Href: "https://fx.finsaitrade.com/auth/register",
+  ctaButton3Href: "https://portal.finsaitrade.com/register",
 };
 
 export default async function IBCTASection() {

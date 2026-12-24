@@ -8,7 +8,7 @@ const FALLBACK = {
   ctaDescription:
     "Regulated, protected, and built for serious traders. Join Finsai Trade today.",
   ctaPrimaryLabel: "Start Trading",
-  ctaPrimaryHref: "https://fx.finsaitrade.com/auth/register",
+  ctaPrimaryHref: "https://portal.finsaitrade.com/register",
   ctaImage: "/regulations-v2/cta-bg.png",
 };
 

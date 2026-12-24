@@ -82,7 +82,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "text": "Track live price movements and trade CFDs on major cryptocurrencies with Finsai Trade. CFDs give price exposure, not ownership of the coins, and leverage can magnify losses, so practise on a demo account first.",
       "primary": {
         "label": "Open a Trading Account",
-        "href": "https://fx.finsaitrade.com/auth/register"
+        "href": "https://portal.finsaitrade.com/register"
       },
       "secondary": {
         "label": "Explore Crypto",
@@ -602,7 +602,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "text": "Access gold, major currency pairs and index CFDs on MetaTrader 5, with stop-loss and take-profit orders built in. CFDs are leveraged and can result in rapid losses, so practise on a demo account first.",
       "primary": {
         "label": "Open a Trading Account",
-        "href": "https://fx.finsaitrade.com/auth/register"
+        "href": "https://portal.finsaitrade.com/register"
       },
       "secondary": {
         "label": "Explore Forex",
@@ -929,7 +929,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Trade commodity CFDs on MT5",
       text: "Trade CFDs on metals and energies, including gold, silver and crude oil, on MetaTrader 5. CFDs are leveraged and can result in rapid losses, so practise on a demo account first.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore Commodities", href: "/commodities" },
     },
     metaTitle: "Best Commodity to Trade in India: 5 Most-Traded Commodities (FY26)",
@@ -1471,7 +1471,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Trade global markets on MT5",
       text: "Trade CFDs on major US shares, indices and metals on MetaTrader 5. Practise on a demo account first and trade only with money you can afford to lose.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore Stocks", href: "/stocks" },
     },
     metaTitle: "T+0 Settlement: How On-Chain Rails Cut Settlement Risk",
@@ -1781,7 +1781,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Trade the US tech market on MT5",
       text: "Trade CFDs on major US shares and indices such as the Nasdaq 100 on MetaTrader 5. Check the platform for the current list of available instruments, and practise on a demo account first.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore Stocks", href: "/stocks" },
     },
     metaTitle: "Anthropic IPO (2026): Share Price, $1.5T Valuation & How to Buy ANT",
@@ -2148,7 +2148,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Trade the markets behind real-world assets",
       text: "Get exposure to gold, indices and global shares through CFDs on MetaTrader 5. Practise on a demo account first and trade only with money you can afford to lose.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore Metals", href: "/metals" },
     },
     metaTitle: "Tokenized RWAs: Fractional Ownership for Retail Investors",
@@ -2412,7 +2412,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Set your risk levels on MT5",
       text: "Use stop-loss and take-profit orders on MetaTrader 5, practise on a demo account first, and size every trade to the risk you can carry.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore MT5", href: "/mt5" },
     },
     metaTitle: "Can AI Predict Risk Better Than a Stop-Loss?",
@@ -2705,7 +2705,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Automate your strategy on MT5",
       text: "Run Expert Advisors on MetaTrader 5, test on a demo account first, and keep your own risk limits in place.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore MT5", href: "/mt5" },
     },
     metaTitle: "Retail Algorithmic Trading: Closing the Institutional Gap",
@@ -3102,7 +3102,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Ready to Simplify Your Trading Strategy?",
       text: "Stop switching between different trading apps. Experience unified execution across Forex, Crypto, Stocks, Commodities, and Indices with up to 500x leverage and 0.0 pip raw ECN spreads.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore MT5 Account Types", href: "/mt5" },
     },
     metaTitle: "Can You Trade on Multiple Platforms? Rules & MT5 Setup",
@@ -3499,7 +3499,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Automate your strategy on MT5",
       text: "Run Expert Advisors on MetaTrader 5, with your own risk limits in place.",
-      primary: { label: "Open a Trading Account", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Open a Trading Account", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore MT5", href: "/mt5" },
     },
     metaTitle: "Agentic AI in Trading: Transforming Autonomous Execution",
@@ -3697,7 +3697,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Trade gold with Finsai Trade",
       text: "Follow XAU/USD and other precious metals from one MetaTrader 5 account.",
-      primary: { label: "Start Trading Today", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Start Trading Today", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore Metals", href: "/metals" },
     },
     metaTitle:
@@ -4377,7 +4377,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: {
       heading: "Trade gold with Finsai Trade",
       text: "Follow XAU/USD and other precious metals from one MetaTrader 5 account.",
-      primary: { label: "Start Trading Today", href: "https://fx.finsaitrade.com/auth/register" },
+      primary: { label: "Start Trading Today", href: "https://portal.finsaitrade.com/register" },
       secondary: { label: "Explore Metals", href: "/metals" },
     },
     metaTitle:

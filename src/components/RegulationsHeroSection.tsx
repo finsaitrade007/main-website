@@ -9,7 +9,7 @@ const FALLBACK = {
   heroDescription:
     "Finsai Trade protects your funds through strict regulation, segregated accounts, and advanced security measures.",
   heroPrimaryCtaLabel: "Open Live Account",
-  heroPrimaryCtaHref: "https://fx.finsaitrade.com/auth/register",
+  heroPrimaryCtaHref: "https://portal.finsaitrade.com/register",
   heroImage: "/regulations-v2/image-74.png",
 };
 

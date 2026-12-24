@@ -15,7 +15,7 @@ const FALLBACK: Pick<
   heroDescription:
     "Deposit and withdraw funds seamlessly using trusted, fast and secure options.",
   heroPrimaryCtaLabel: "Deposit Funds",
-  heroPrimaryCtaHref: "https://fx.finsaitrade.com/auth/register",
+  heroPrimaryCtaHref: "https://portal.finsaitrade.com/register",
 };
 
 export default async function PaymentsHeroSection() {

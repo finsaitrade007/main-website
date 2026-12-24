@@ -15,7 +15,7 @@ export default function ToolsHeroSection() {
           all in one place.
         </p>
         <div className="tl-hero-ctas">
-          <Link href="https://fx.finsaitrade.com/auth/register" className="tl-btn-primary" style={{ background: G }}>
+          <Link href="https://portal.finsaitrade.com/register" className="tl-btn-primary" style={{ background: G }}>
             Start Trading Now
             <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden>
               <path d="M1 7h16m0 0-5.5-5.5M17 7l-5.5 5.5" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />

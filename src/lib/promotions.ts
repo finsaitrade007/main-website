@@ -89,7 +89,7 @@ export const HERO_PROMOS: HeroPromo[] = [
     title: "New Year Trading Boost",
     subtitle: "On your first deposit",
     ctaLabel: "Smart Choice Account",
-    href: "https://fx.finsaitrade.com/auth/register",
+    href: "https://portal.finsaitrade.com/register",
     terms: "*T&C apply.",
     // FinsaiUpdated.fig, "Version 3 / Mobile · 390".
     mobile: {
@@ -111,7 +111,7 @@ export const HERO_PROMOS: HeroPromo[] = [
   //   width: 1774,
   //   height: 887,
   //   alt: "New Year Trading Boost, 3 Dec 2026 to 1 Jan 2027: 25% bonus on your first deposit, up to $5,000, on the Smart Choice account. T&C apply.",
-  //   href: "https://fx.finsaitrade.com/auth/register",
+  //   href: "https://portal.finsaitrade.com/register",
   //   ctaLabel: "Claim 25% Bonus",
   //   terms: "Smart Choice account only. *T&C apply.",
   //   startsAt: "2026-12-03T00:00:00+05:30",

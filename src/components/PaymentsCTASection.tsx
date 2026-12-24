@@ -10,7 +10,7 @@ const FALLBACK: Pick<
   ctaDescription:
     "Add funds through trusted payment methods and stay focused on opportunities across forex, crypto, indices, and more.",
   ctaPrimaryLabel: "Start Funding Now",
-  ctaPrimaryHref: "https://fx.finsaitrade.com/auth/register",
+  ctaPrimaryHref: "https://portal.finsaitrade.com/register",
 };
 
 export default async function PaymentsCTASection() {

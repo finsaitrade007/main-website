@@ -28,7 +28,7 @@ const cards: FlowCard[] = [
     title: "Fund Your Account in Minutes",
     description:
       "Depositing into your Finsai Trade account is simple, secure, and near-instant. Follow these five steps and you'll be ready to trade instantly.",
-    cta: { label: "Deposit now", href: "https://fx.finsaitrade.com/auth/login" },
+    cta: { label: "Deposit now", href: "https://portal.finsaitrade.com/login" },
     steps: [
       {
         title: "Log in \u2192 Deposit",
@@ -60,7 +60,7 @@ const cards: FlowCard[] = [
     title: "Fast & Secure Withdrawals",
     description:
       "Withdraw funds within 1 working day** directly to your verified crypto wallet with a smooth and reliable payout process.",
-    cta: { label: "Withdraw now", href: "https://fx.finsaitrade.com/auth/login" },
+    cta: { label: "Withdraw now", href: "https://portal.finsaitrade.com/login" },
     steps: [
       {
         title: "Select Withdraw",

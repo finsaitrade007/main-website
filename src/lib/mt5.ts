@@ -1,7 +1,7 @@
 /** MetaTrader 5 download + portal links used on /mt5. */
 
 export const MT5_OPEN_ACCOUNT_HREF =
-  "https://fx.finsaitrade.com/auth/register";
+  "https://portal.finsaitrade.com/register";
 
 export const MT5_WEBTRADER_HREF = "https://trade.mql5.com/trade";
 

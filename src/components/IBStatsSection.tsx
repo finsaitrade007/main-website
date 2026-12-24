@@ -30,7 +30,7 @@ export default async function IBStatsSection() {
   const badge = data?.statsBadge ?? "Built for Ambitious IBs";
   const title = data?.statsTitle ?? "Join The Fastest Growing Partner Program Now";
   const ctaLabel = data?.statsCtaLabel ?? "Be Our Partner →";
-  const ctaHref = data?.statsCtaHref ?? "https://fx.finsaitrade.com/auth/register";
+  const ctaHref = data?.statsCtaHref ?? "https://portal.finsaitrade.com/register";
 
   const rawStats = data?.stats?.length ? data.stats : fallbackStats;
   const stats = rawStats.map((s) => {

@@ -13,7 +13,7 @@ const FALLBACK: Pick<
   ctaDescription:
     "Join a platform built for active traders with multi-asset access, educational support, trading rewards, and scalable partner opportunities.",
   ctaPrimaryLabel: "Get Started Today",
-  ctaPrimaryHref: "https://fx.finsaitrade.com/auth/register",
+  ctaPrimaryHref: "https://portal.finsaitrade.com/register",
 };
 
 export default async function AboutCTASection() {

@@ -227,7 +227,7 @@ function AccountCard({
         </div>
 
         <Link
-          href="https://fx.finsaitrade.com/auth/register"
+          href="https://portal.finsaitrade.com/register"
           style={{
             display: "inline-flex",
             alignItems: "center",

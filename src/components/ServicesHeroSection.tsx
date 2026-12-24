@@ -15,7 +15,7 @@ const FALLBACK: Pick<
   heroDescription:
     "Experience seamless all in one trading across Forex, Crypto, Commodities, and Indices. Finsai Trade delivers a unified trader platform ecosystem designed to bridge institutional execution with user-friendly accessibility for ambitious beginners and active traders alike.",
   heroPrimaryCtaLabel: "Start Trading →",
-  heroPrimaryCtaHref: "https://fx.finsaitrade.com/auth/register",
+  heroPrimaryCtaHref: "https://portal.finsaitrade.com/register",
 };
 
 export default async function ServicesHeroSection() {

@@ -52,7 +52,7 @@ const FALLBACK: Pick<
     { id: 3, label: "Secure & FSC Regulated Forex Broker Infrastructure" },
   ],
   heroCtaPrimaryLabel: "Start Trading Now",
-  heroCtaPrimaryHref: "https://fx.finsaitrade.com/auth/register",
+  heroCtaPrimaryHref: "https://portal.finsaitrade.com/register",
   heroCtaSecondaryLabel: "Try Demo",
   heroCtaSecondaryHref: "/contactus",
 };

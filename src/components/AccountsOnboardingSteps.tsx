@@ -78,7 +78,7 @@ export default async function AccountsOnboardingSteps() {
   const data = await getAccountsPage();
   const title = data?.onboardingTitle ?? "Open Your Trading Account";
   const ctaHref =
-    data?.onboardingCtaHref ?? "https://fx.finsaitrade.com/auth/register";
+    data?.onboardingCtaHref ?? "https://portal.finsaitrade.com/register";
   const ctaLabel = data?.onboardingCtaLabel ?? "Open Live Account";
   const steps =
     data?.onboardingSteps?.length

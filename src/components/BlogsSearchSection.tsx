@@ -195,7 +195,7 @@ export function BlogsSearchDesktop({ allCards }: { allCards: BlogCard[] }) {
 
       {/* Start Trading Today button */}
       <Link
-        href="https://fx.finsaitrade.com/auth/register"
+        href="https://portal.finsaitrade.com/register"
         style={{
           position: "absolute",
           top: "866px",   /* row 2 ends at 500 + 320 = 820; keep the original 46px gap */
@@ -267,7 +267,7 @@ export function BlogsSearchMobile({ allCards }: { allCards: BlogCard[] }) {
       {/* Start Trading Today button */}
       <div style={{ display: "flex", justifyContent: "center", marginTop: "32px" }}>
         <Link
-          href="https://fx.finsaitrade.com/auth/register"
+          href="https://portal.finsaitrade.com/register"
           style={{
             width: "100%",
             maxWidth: "276px",

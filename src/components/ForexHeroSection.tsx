@@ -1,7 +1,7 @@
 import Image from "next/image";
 import SmartLink from "@/components/SmartLink";
 
-const REGISTER_HREF = "https://fx.finsaitrade.com/auth/register";
+const REGISTER_HREF = "https://portal.finsaitrade.com/register";
 
 /* Figma hero stat icons (ri_currency-fill, teenyicons_candle-chart-solid,
  * ri_swap-line). Gradient ids namespaced per component. */

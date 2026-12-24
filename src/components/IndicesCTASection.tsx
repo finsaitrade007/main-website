@@ -116,7 +116,7 @@ export default function IndicesCTASection() {
           }}
         >
           <SmartLink
-            href="https://fx.finsaitrade.com/auth/register"
+            href="https://portal.finsaitrade.com/register"
             style={{
               position: "absolute",
               top: 5,

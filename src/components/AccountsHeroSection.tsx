@@ -17,9 +17,9 @@ const FALLBACK: Pick<
   heroDescription:
     "Find the right Forex trading account tailored to your strategy. From first-time traders starting with a $100 minimum deposit to experienced market players seeking a raw spread ECN account, Finsai Trade offers multi-asset forex account types built for every stage of your trading journey.",
   heroPrimaryCtaLabel: "Open Live Account",
-  heroPrimaryCtaHref: "https://fx.finsaitrade.com/auth/register",
+  heroPrimaryCtaHref: "https://portal.finsaitrade.com/register",
   heroSecondaryCtaLabel: "Try Free Demo",
-  heroSecondaryCtaHref: "https://fx.finsaitrade.com/auth/register",
+  heroSecondaryCtaHref: "https://portal.finsaitrade.com/register",
 };
 
 export default async function AccountsHeroSection() {
