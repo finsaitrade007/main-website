@@ -36,6 +36,14 @@ type FetchOptions = {
   tags?: string[];
 };
 
+/** Old portal URLs (fx.finsaitrade.com, gone) to the new portal's pages. */
+export function rewritePortalLinks(text: string): string {
+  return text
+    .replace(/https?:\/\/fx\.finsaitrade\.com\/auth\/register/g, "https://portal.finsaitrade.com/register")
+    .replace(/https?:\/\/fx\.finsaitrade\.com\/auth\/login/g, "https://portal.finsaitrade.com/login")
+    .replace(/https?:\/\/fx\.finsaitrade\.com\/?/g, "https://portal.finsaitrade.com/");
+}
+
 export async function strapiFetch<T>(
   path: string,
   opts: FetchOptions = {},
@@ -74,7 +82,9 @@ export async function _strapiFetchReal<T>(
       console.warn(`[strapi] ${res.status} ${res.statusText} on ${url}`);
       return null;
     }
-    const json = (await res.json()) as { data: T };
+    // The client portal moved from fx.finsaitrade.com to portal.finsaitrade.com
+    // (24 Dec 2026), and CMS entries still hold the old links: rewrite them here.
+    const json = JSON.parse(rewritePortalLinks(await res.text())) as { data: T };
     return json?.data ?? null;
   } catch (err) {
     console.warn(`[strapi] fetch failed for ${url}:`, err);
