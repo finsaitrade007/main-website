@@ -62,6 +62,21 @@ export type VideoPromo = PromoSchedule & {
 export type HeroPromo = ImagePromo | VideoPromo;
 
 export const HERO_PROMOS: HeroPromo[] = [
+  // New Year 100% bonus: sends visitors to the campaign page, lp.finsaitrade.com.
+  // Banner built from the LP's own artwork (Santa hat) and tiers (lib/offer.ts there).
+  {
+    kind: "image",
+    id: "new-year-100-bonus-lp",
+    image: "/promotions/new-year-100-bonus-hero.jpg",
+    width: 2400,
+    height: 1200,
+    alt: "100% tradable bonus on small deposits, Smart Choice accounts, valid till 1 Jan 2027: 100% up to $500, 50% up to $2,500, 30% up to $10,000, 20% on $50,000 or more. T&C apply.",
+    href: "https://lp.finsaitrade.com/?utm_source=finsaitrade.com&utm_medium=website&utm_campaign=new_year_100_hero",
+    ctaLabel: "Claim Bonus",
+    terms: "Smart Choice accounts only. *T&C apply.",
+    startsAt: "2026-12-24T00:00:00+05:30",
+    endsAt: "2027-01-02T00:00:00+05:30",
+  },
   // New Year Trading Boost: the animated hero from the Finsai.fig design (Version 2).
   {
     kind: "video",
