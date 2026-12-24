@@ -88,6 +88,12 @@ async function verifyRecaptcha(
   }
 }
 
+/** The forms send the reCAPTCHA token hex-encoded so Cloudflare's firewall does not block it. */
+function decodeHexToken(hex: string | undefined): string | undefined {
+  if (!hex || !/^(?:[0-9a-f]{2})+$/i.test(hex) || hex.length > 20000) return undefined;
+  return Buffer.from(hex, "hex").toString("utf8");
+}
+
 export async function POST(req: NextRequest) {
   let form: FormData;
   try {
@@ -111,7 +117,7 @@ export async function POST(req: NextRequest) {
   }
 
   const captcha = await verifyRecaptcha(
-    pickString(form, "recaptchaToken"),
+    pickString(form, "recaptchaToken") ?? decodeHexToken(pickString(form, "recaptchaTokenHex")),
     formType === "careers" ? "careers_submit" : "contact_submit",
   );
   if (!captcha.ok) {

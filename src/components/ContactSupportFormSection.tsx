@@ -438,7 +438,11 @@ function ContactForm({
         try {
           const token = await recaptcha.execute("contact_submit");
           if (token) {
-            fd.set("recaptchaToken", token);
+            // Hex-encoded: Cloudflare's firewall blocks raw tokens (their "-"/"_" runs look like SQL to it).
+            fd.set(
+              "recaptchaTokenHex",
+              Array.from(new TextEncoder().encode(token), (b) => b.toString(16).padStart(2, "0")).join(""),
+            );
           }
         } catch {
           // Captcha unavailable — proceed without token; the server treats
